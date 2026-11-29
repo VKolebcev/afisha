@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T22:19:29+03:00",
+  "last_updated": "2026-11-29T04:45:42+03:00",
   "productions": [
     {
       "id": "fomenki-arkadiya",
@@ -304,52 +304,24 @@
     },
     {
       "id": "shalom-natan",
-      "name": "Натан Mудрый",
+      "name": "Натан Мудрый",
       "theater": "Театр Шалом",
       "description": "",
-      "image": "https://cdn-ru.bitrix24.ru/b1452541/landing/9d0/9d045aa39444c288f1fb474a3459ebd3/nat_1920_750_1x.png",
+      "image": "",
       "url": "https://shalom-theatre.ru/spektakli/Nathan/",
-      "available": true,
+      "available": false,
       "price_min": 0,
       "price_max": 0,
       "currency": "₽",
-      "error": null,
-      "dates": [
-        {
-          "date": "2027-01-03",
-          "time": "19:00",
-          "weekday": "Вс",
-          "available": true,
-          "price_min": 0,
-          "price_max": 0,
-          "buy_url": "https://tickets.mos.ru/widget/wv2?eventId=71041&agentId=museum171_nonmos"
-        },
-        {
-          "date": "2027-01-30",
-          "time": "19:00",
-          "weekday": "Сб",
-          "available": true,
-          "price_min": 0,
-          "price_max": 0,
-          "buy_url": "https://tickets.mos.ru/widget/wv2?eventId=71041&agentId=museum171_nonmos"
-        },
-        {
-          "date": "2027-01-31",
-          "time": "19:00",
-          "weekday": "Вс",
-          "available": true,
-          "price_min": 0,
-          "price_max": 0,
-          "buy_url": "https://tickets.mos.ru/widget/wv2?eventId=71041&agentId=museum171_nonmos"
-        }
-      ]
+      "error": "Ошибка обработки — посмотрите вручную",
+      "dates": []
     },
     {
       "id": "shalom-lir",
-      "name": "ЛИР",
+      "name": "Лир",
       "theater": "Театр Шалом",
       "description": "",
-      "image": "https://cdn-ru.bitrix24.ru/b1452541/landing/2e5/2e59960325a7d758b8283e0dd9fb41d5/605662b1_9688_4925_8761_6590340aef8c_1x.webp",
+      "image": "",
       "url": "https://shalom-theatre.ru/spektakli/lear/",
       "available": true,
       "price_min": 0,
@@ -899,14 +871,14 @@
       "id": "entracte-mitina",
       "name": "Митина любовь",
       "theater": "Антракт",
-      "description": "В спектакле «Митина любовь» режиссер не только переосмысляет повесть, но и добавляет несколько ярких музыкальных фрагментов. Как и во многих других постановках, Наставшев выступает здесь как автор инсценировки, композитор и художник. Владислав Наставшев: «Главный вопрос для меня: что происходит с Митей? Катя действительно существует или все события происходят во внутреннем мире героя? А если Катя существует? Она играет спектакль? Она репетирует? Готовит роль? Кто она? Актриса или сила судьбы? Человек или нет? Митю играет молодой артист Андрей Мартынов, а Катю – Аня Чиповская. Между ними поколе",
-      "image": "https://static.tildacdn.com/tild3333-6534-4662-b734-306634363833/ML-Poster-Red-00.jpg",
+      "description": "",
+      "image": "",
       "url": "https://entracte.moscow/mitina",
       "available": false,
       "price_min": 0,
       "price_max": 0,
       "currency": "₽",
-      "error": "Ближайших дат не найдено",
+      "error": "Ошибка обработки — посмотрите вручную",
       "dates": []
     },
     {
