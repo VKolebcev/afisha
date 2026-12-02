@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T08:19:08+03:00",
+  "last_updated": "2026-12-02T03:43:30+03:00",
   "productions": [
     {
       "id": "fomenki-arkadiya",
@@ -594,7 +594,7 @@
       "description": "К лассическая постановка эпохального романа Л.Н. Толстого к 100-летию Театра имени Евгения Вахтангова. События наполеоновских войн, размышления о состоянии общества — это фон для истории, рассказанной в спектакле. На первый план выходят семьи: Ростовы, Болконские, Курагины, Друбецкие… Жизнь человека в момент перелома эпох. Мир эстетичный, хрупкий, театральный — всё это поглощается кометой 1812 года. В этой постановке нет павильона, нет нагромождения бытовых деталей, артисты не прячутся за декорациями. Когда события четырёх томов романа укладываются в без малого 5 часов сценического действия — ",
       "image": "https://vakhtangov.ru/uploads/2021/09/DSC_1195-250x167.jpg",
       "url": "https://vakhtangov.ru/show/war_and_peace/",
-      "available": false,
+      "available": true,
       "price_min": 1500,
       "price_max": 15000,
       "currency": "₽",
@@ -604,10 +604,10 @@
           "date": "2026-12-11",
           "time": "19:00",
           "weekday": "Пт",
-          "available": false,
+          "available": true,
           "price_min": 1500,
           "price_max": 15000,
-          "buy_url": "#"
+          "buy_url": "https://vakhtangov.ru/tickets/buy/?stageuid=main&datetime=2026-12-11-19-00-00"
         },
         {
           "date": "2026-12-30",
@@ -665,15 +665,6 @@
       "currency": "₽",
       "error": null,
       "dates": [
-        {
-          "date": "2026-12-01",
-          "time": "19:30",
-          "weekday": "Вт",
-          "available": true,
-          "price_min": 1800,
-          "price_max": 5300,
-          "buy_url": "https://vakhtangov.ru/tickets/buy/?stageuid=new&datetime=2026-12-01-19-30-00"
-        },
         {
           "date": "2026-12-26",
           "time": "19:30",
@@ -743,10 +734,10 @@
           "date": "2027-01-08",
           "time": "19:30",
           "weekday": "Пт",
-          "available": false,
+          "available": true,
           "price_min": 1800,
           "price_max": 5300,
-          "buy_url": "#"
+          "buy_url": "https://vakhtangov.ru/tickets/buy/?stageuid=new&datetime=2027-01-08-19-30-00"
         },
         {
           "date": "2027-01-21",
@@ -985,6 +976,24 @@
           "price_min": 0,
           "price_max": 0,
           "buy_url": "https://www.brodsky.online/tickets/bookplaces/14693/"
+        },
+        {
+          "date": "2027-01-16",
+          "time": "17:00",
+          "weekday": "Сб",
+          "available": true,
+          "price_min": 0,
+          "price_max": 0,
+          "buy_url": "https://www.brodsky.online/tickets/bookplaces/15276/"
+        },
+        {
+          "date": "2027-01-16",
+          "time": "20:00",
+          "weekday": "Сб",
+          "available": true,
+          "price_min": 0,
+          "price_max": 0,
+          "buy_url": "https://www.brodsky.online/tickets/bookplaces/15277/"
         }
       ]
     },
