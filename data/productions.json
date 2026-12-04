@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T17:09:19+03:00",
+  "last_updated": "2026-12-05T01:15:40+03:00",
   "productions": [
     {
       "id": "fomenki-arkadiya",
@@ -629,6 +629,15 @@
           "price_min": 3300,
           "price_max": 4800,
           "buy_url": "#"
+        },
+        {
+          "date": "2027-02-08",
+          "time": "19:30",
+          "weekday": "Пн",
+          "available": false,
+          "price_min": 3300,
+          "price_max": 4800,
+          "buy_url": "#"
         }
       ]
     },
@@ -639,7 +648,7 @@
       "description": "К лассическая постановка эпохального романа Л.Н. Толстого к 100-летию Театра имени Евгения Вахтангова. События наполеоновских войн, размышления о состоянии общества — это фон для истории, рассказанной в спектакле. На первый план выходят семьи: Ростовы, Болконские, Курагины, Друбецкие… Жизнь человека в момент перелома эпох. Мир эстетичный, хрупкий, театральный — всё это поглощается кометой 1812 года. В этой постановке нет павильона, нет нагромождения бытовых деталей, артисты не прячутся за декорациями. Когда события четырёх томов романа укладываются в без малого 5 часов сценического действия — ",
       "image": "https://vakhtangov.ru/uploads/2021/09/DSC_1195-250x167.jpg",
       "url": "https://vakhtangov.ru/show/war_and_peace/",
-      "available": false,
+      "available": true,
       "price_min": 1500,
       "price_max": 15000,
       "currency": "₽",
@@ -667,15 +676,33 @@
           "date": "2027-01-03",
           "time": "19:00",
           "weekday": "Вс",
+          "available": true,
+          "price_min": 1500,
+          "price_max": 15000,
+          "buy_url": "https://vakhtangov.ru/tickets/buy/?stageuid=main&datetime=2027-01-03-19-00-00"
+        },
+        {
+          "date": "2027-01-25",
+          "time": "19:00",
+          "weekday": "Пн",
           "available": false,
           "price_min": 1500,
           "price_max": 15000,
           "buy_url": "#"
         },
         {
-          "date": "2027-01-25",
+          "date": "2027-02-06",
           "time": "19:00",
-          "weekday": "Пн",
+          "weekday": "Сб",
+          "available": false,
+          "price_min": 1500,
+          "price_max": 15000,
+          "buy_url": "#"
+        },
+        {
+          "date": "2027-02-19",
+          "time": "19:00",
+          "weekday": "Пт",
           "available": false,
           "price_min": 1500,
           "price_max": 15000,
@@ -736,6 +763,24 @@
           "price_min": 1800,
           "price_max": 5300,
           "buy_url": "https://vakhtangov.ru/tickets/buy/?stageuid=new&datetime=2027-01-29-19-30-00"
+        },
+        {
+          "date": "2027-02-04",
+          "time": "19:30",
+          "weekday": "Чт",
+          "available": false,
+          "price_min": 1800,
+          "price_max": 5300,
+          "buy_url": "#"
+        },
+        {
+          "date": "2027-02-10",
+          "time": "19:30",
+          "weekday": "Ср",
+          "available": false,
+          "price_min": 1800,
+          "price_max": 5300,
+          "buy_url": "#"
         }
       ]
     },
@@ -747,11 +792,21 @@
       "image": "https://vakhtangov.ru/uploads/2023/12/DSC03108-250x167.jpg",
       "url": "https://vakhtangov.ru/show/pushkin_tales",
       "available": false,
-      "price_min": 0,
-      "price_max": 0,
+      "price_min": 350,
+      "price_max": 4200,
       "currency": "₽",
       "error": null,
-      "dates": []
+      "dates": [
+        {
+          "date": "2027-02-05",
+          "time": "19:00",
+          "weekday": "Пт",
+          "available": false,
+          "price_min": 350,
+          "price_max": 4200,
+          "buy_url": "#"
+        }
+      ]
     },
     {
       "id": "vakhtangov-fellini",
@@ -766,15 +821,6 @@
       "currency": "₽",
       "error": null,
       "dates": [
-        {
-          "date": "2026-12-04",
-          "time": "19:30",
-          "weekday": "Пт",
-          "available": false,
-          "price_min": 1800,
-          "price_max": 5300,
-          "buy_url": "#"
-        },
         {
           "date": "2027-01-08",
           "time": "19:30",
@@ -792,6 +838,15 @@
           "price_min": 1800,
           "price_max": 5300,
           "buy_url": "https://vakhtangov.ru/tickets/buy/?stageuid=new&datetime=2027-01-21-19-30-00"
+        },
+        {
+          "date": "2027-02-17",
+          "time": "19:30",
+          "weekday": "Ср",
+          "available": false,
+          "price_min": 1800,
+          "price_max": 5300,
+          "buy_url": "#"
         }
       ]
     },
