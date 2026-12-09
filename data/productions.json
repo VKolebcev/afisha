@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T20:28:02+03:00",
+  "last_updated": "2026-12-09T06:03:18+03:00",
   "productions": [
     {
       "id": "fomenki-arkadiya",
@@ -522,17 +522,36 @@
     },
     {
       "id": "sreda21-filosofia",
-      "name": "Философия другого переулка",
+      "name": "«Философия другого переулка»",
       "theater": "Среда 21",
-      "description": "",
-      "image": "",
+      "description": "Панк-кабаре Андрея Родионова и Екатерины Троепольской, посвящённое Александру Пятигорскому. Спектакль в театре «Среда 21».",
+      "image": "https://static.tildacdn.com/tild3630-6436-4862-b961-306562623135/photo_2025-04-16_124.jpeg",
       "url": "https://sreda21.ru/filosofija-drugogo-pereulka",
-      "available": false,
+      "available": true,
       "price_min": 0,
       "price_max": 0,
       "currency": "₽",
-      "error": "Ошибка обработки — посмотрите вручную",
-      "dates": []
+      "error": null,
+      "dates": [
+        {
+          "date": "2026-12-17",
+          "time": "19:30",
+          "weekday": "Чт",
+          "available": true,
+          "price_min": 0,
+          "price_max": 0,
+          "buy_url": "https://www.afisha.ru/wl/1450/api#/place/1453220"
+        },
+        {
+          "date": "2027-01-31",
+          "time": "19:30",
+          "weekday": "Вс",
+          "available": true,
+          "price_min": 0,
+          "price_max": 0,
+          "buy_url": "https://www.afisha.ru/wl/1450/api#/place/1481304"
+        }
+      ]
     },
     {
       "id": "sovremennik-art",
@@ -639,10 +658,10 @@
           "date": "2026-12-11",
           "time": "19:00",
           "weekday": "Пт",
-          "available": false,
+          "available": true,
           "price_min": 1500,
           "price_max": 15000,
-          "buy_url": "#"
+          "buy_url": "https://vakhtangov.ru/tickets/buy/?stageuid=main&datetime=2026-12-11-19-00-00"
         },
         {
           "date": "2026-12-30",
@@ -657,10 +676,10 @@
           "date": "2027-01-03",
           "time": "19:00",
           "weekday": "Вс",
-          "available": true,
+          "available": false,
           "price_min": 1500,
           "price_max": 15000,
-          "buy_url": "https://vakhtangov.ru/tickets/buy/?stageuid=main&datetime=2027-01-03-19-00-00"
+          "buy_url": "#"
         },
         {
           "date": "2027-01-25",
