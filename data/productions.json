@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T06:03:18+03:00",
+  "last_updated": "2026-12-09T22:41:59+03:00",
   "productions": [
     {
       "id": "fomenki-arkadiya",
@@ -231,8 +231,18 @@
       "price_min": 0,
       "price_max": 0,
       "currency": "₽",
-      "error": "Блок .nearest_events_performances пуст — JS не успел отрендерить. Попробуй увеличить задержку в fetch().",
-      "dates": []
+      "error": null,
+      "dates": [
+        {
+          "date": "2027-02-16",
+          "time": "20:00",
+          "weekday": "Вт",
+          "available": false,
+          "price_min": 0,
+          "price_max": 0,
+          "buy_url": ""
+        }
+      ]
     },
     {
       "id": "okolo-shkola",
@@ -658,10 +668,10 @@
           "date": "2026-12-11",
           "time": "19:00",
           "weekday": "Пт",
-          "available": true,
+          "available": false,
           "price_min": 1500,
           "price_max": 15000,
-          "buy_url": "https://vakhtangov.ru/tickets/buy/?stageuid=main&datetime=2026-12-11-19-00-00"
+          "buy_url": "#"
         },
         {
           "date": "2026-12-30",
@@ -791,7 +801,7 @@
       "description": "1830-й год. В Болдино, в уединении Александр Сергеевич Пушкин пишет своё первое завершённое прозаическое произведение, знаменитые «Повести Белкина». Всю жизнь обращавший внимание на знаки судьбы, поэт как будто подводит своеобразные итоги прошлого и думает о будущем. Герои его историй любят, страдают, играют роли, блуждают в метели, стреляются на дуэлях, гонятся за похищенной дочерью, ищут счастье, но в конце концов всё в их жизнях меняет Случай. Анатолий Шульев: «Даже когда наступает самое тёмное время года, тёмное время жизни, надо чуть-чуть подождать утра, весны — и за смертью снова жизнь н",
       "image": "https://vakhtangov.ru/uploads/2023/12/DSC03108-250x167.jpg",
       "url": "https://vakhtangov.ru/show/pushkin_tales",
-      "available": false,
+      "available": true,
       "price_min": 350,
       "price_max": 4200,
       "currency": "₽",
@@ -801,10 +811,10 @@
           "date": "2027-02-05",
           "time": "19:00",
           "weekday": "Пт",
-          "available": false,
+          "available": true,
           "price_min": 350,
           "price_max": 4200,
-          "buy_url": "#"
+          "buy_url": "https://vakhtangov.ru/tickets/buy/?stageuid=main&datetime=2027-02-05-19-00-00"
         }
       ]
     },
