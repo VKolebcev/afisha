@@ -1,19 +1,38 @@
 {
-  "last_updated": "2026-12-16T19:29:31+03:00",
+  "last_updated": "2026-12-17T02:38:55+03:00",
   "productions": [
     {
       "id": "fomenki-arkadiya",
       "name": "Аркадия",
       "theater": "Мастерская Петра Фоменко",
-      "description": "",
-      "image": "",
+      "description": "«Аркадия» Тома Стоппарда – пьеса изящная и умная; алгебраически выверенная как математическая формула; гармоничная как интеллектуальный пазл. В ней есть и по-уайльдовски острое слово, и интрига, и искусно обрисованные характеры, и многослойный подтекст. Любое слово, любая деталь играют, дополняют и уточняют сюжетные линии и образы персонажей. Действие происходит в комнате огромного загородного дома в графстве Дербишир в начале XIX века, а также в наши дни. Изыскания двух современных учёных, их отношения переплетаются с жизнями тех, кто обитал в этом же доме почти двести лет назад. Вы можете на",
+      "image": "https://fomenki.ru/f/performance/26523_c.png",
       "url": "https://fomenki.ru/performance/arcadia/",
-      "available": false,
-      "price_min": 0,
-      "price_max": 0,
+      "available": true,
+      "price_min": 1000,
+      "price_max": 10000,
       "currency": "₽",
-      "error": "Ошибка обработки — посмотрите вручную",
-      "dates": []
+      "error": null,
+      "dates": [
+        {
+          "date": "2027-01-16",
+          "time": "19:00",
+          "weekday": "Сб",
+          "available": true,
+          "price_min": 1000,
+          "price_max": 10000,
+          "buy_url": "https://fomenki.ru/boxoffice/#61923046"
+        },
+        {
+          "date": "2027-02-23",
+          "time": "19:00",
+          "weekday": "Вт",
+          "available": true,
+          "price_min": 1000,
+          "price_max": 10000,
+          "buy_url": "https://fomenki.ru/boxoffice/#63515269"
+        }
+      ]
     },
     {
       "id": "electro-piknik-1",
@@ -640,19 +659,19 @@
           "date": "2027-02-06",
           "time": "19:00",
           "weekday": "Сб",
-          "available": true,
+          "available": false,
           "price_min": 1500,
           "price_max": 15000,
-          "buy_url": "https://vakhtangov.ru/tickets/buy/?stageuid=main&datetime=2027-02-06-19-00-00"
+          "buy_url": "#"
         },
         {
           "date": "2027-02-19",
           "time": "19:00",
           "weekday": "Пт",
-          "available": false,
+          "available": true,
           "price_min": 1500,
           "price_max": 15000,
-          "buy_url": "#"
+          "buy_url": "https://vakhtangov.ru/tickets/buy/?stageuid=main&datetime=2027-02-19-19-00-00"
         }
       ]
     },
@@ -687,10 +706,10 @@
           "date": "2026-12-26",
           "time": "19:30",
           "weekday": "Сб",
-          "available": true,
+          "available": false,
           "price_min": 1800,
           "price_max": 5300,
-          "buy_url": "https://vakhtangov.ru/tickets/buy/?stageuid=new&datetime=2026-12-26-19-30-00"
+          "buy_url": "#"
         },
         {
           "date": "2027-01-04",
