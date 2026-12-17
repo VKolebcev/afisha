@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T15:05:32+03:00",
+  "last_updated": "2026-12-17T22:31:48+03:00",
   "productions": [
     {
       "id": "fomenki-arkadiya",
@@ -799,10 +799,10 @@
           "date": "2027-01-21",
           "time": "19:30",
           "weekday": "Чт",
-          "available": false,
+          "available": true,
           "price_min": 1800,
           "price_max": 5300,
-          "buy_url": "#"
+          "buy_url": "https://vakhtangov.ru/tickets/buy/?stageuid=new&datetime=2027-01-21-19-30-00"
         },
         {
           "date": "2027-02-17",
@@ -940,15 +940,6 @@
       "currency": "₽",
       "error": null,
       "dates": [
-        {
-          "date": "2026-12-17",
-          "time": "19:00",
-          "weekday": "Чт",
-          "available": true,
-          "price_min": 500,
-          "price_max": 30000,
-          "buy_url": "https://www.ermolova.ru/repertoire/view/230/"
-        },
         {
           "date": "2026-12-27",
           "time": "19:00",
