@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T12:22:12+03:00",
+  "last_updated": "2026-12-23T21:25:38+03:00",
   "productions": [
     {
       "id": "fomenki-arkadiya",
@@ -89,15 +89,6 @@
       "currency": "₽",
       "error": null,
       "dates": [
-        {
-          "date": "2026-12-23",
-          "time": "19:00",
-          "weekday": "Ср",
-          "available": true,
-          "price_min": 0,
-          "price_max": 0,
-          "buy_url": "https://www.mayakovsky.ru/mos-tickets/?event_id=15874"
-        },
         {
           "date": "2027-01-18",
           "time": "19:00",
@@ -237,97 +228,58 @@
     },
     {
       "id": "okolo-shkola",
-      "name": "Школа для дураков//С.Соколов",
+      "name": "Школа для дураков",
       "theater": "Театр около дома Станиславского",
-      "description": "Сюрреалистическая, в высоком смысле наивная и потому бесконечно трогательная история. Главный герой «Школы для дураков», от лица которого ведётся повествование — ученик Такой-то, мальчик с нелинейным восприятием времени и раздвоением личности. Он вспоминает детство, когда учился в школе, и вспоминая, описывает и комментирует мир, в котором прошедшее время то и дело путается с настоящим. Первый роман Саши Соколова (1973), называют одним из важнейших событий в русской литературе ХХ века. Его высоко оценил, к примеру, Владимир Набоков, а выдающиеся теоретики обнаруживают в нетривиальном по структ",
-      "image": "https://www.okolo.ru/upload/resize_cache/iblock/d8e/1200_900_2/dfnd0fmi82l7uekrlv8a5nv140uf1etv.jpg",
+      "description": "",
+      "image": "",
       "url": "https://www.okolo.ru/shows/shkola-dlya-durakov-s-sokolov/",
-      "available": true,
+      "available": false,
       "price_min": 0,
       "price_max": 0,
       "currency": "₽",
-      "error": null,
-      "dates": [
-        {
-          "date": "2026-12-24",
-          "time": "19:00",
-          "weekday": "Чт",
-          "available": true,
-          "price_min": 0,
-          "price_max": 0,
-          "buy_url": "https://tickets-external.mos.ru/widget/wv2/ticket-selection?eventId=71502&performanceId=61608888&agentId=museum255_notmos"
-        },
-        {
-          "date": "2027-01-27",
-          "time": "19:00",
-          "weekday": "Ср",
-          "available": true,
-          "price_min": 0,
-          "price_max": 0,
-          "buy_url": "https://tickets-external.mos.ru/widget/wv2/ticket-selection?eventId=71502&performanceId=63203794&agentId=museum255_notmos"
-        }
-      ]
+      "error": "Ошибка обработки — посмотрите вручную",
+      "dates": []
     },
     {
       "id": "okolo-yesterday",
-      "name": "Вчера наступило внезапно, Винни-Пух или Прощай, Битлз//А.Милн",
+      "name": "Вчера наступило внезапно, Винни-Пух или Прощай, Битлз",
       "theater": "Театр около дома Станиславского",
-      "description": "«Вчера наступило внезапно» — таков буквальный перевод строчки из песни «Yesterday» The Beatles. В спектакле Юрия Погребничко песни ливерпульской четверки встречаются с диалогами из «Винни-Пуха» Алана Милна, а хмурые персонажи носят телогрейки и шапки ушанки, охотятся на слонопотама, ищут земную ось и цитируют Джона Леннона: «Я плачу, потому что земля круглая». .",
-      "image": "https://www.okolo.ru/upload/iblock/64a/fzjboeupjkwf16fj4lh4a2so2u0zawpn.jpg",
+      "description": "",
+      "image": "",
       "url": "https://www.okolo.ru/shows/yesterday/",
-      "available": true,
+      "available": false,
       "price_min": 0,
       "price_max": 0,
       "currency": "₽",
-      "error": null,
-      "dates": [
-        {
-          "date": "2027-01-23",
-          "time": "19:00",
-          "weekday": "Сб",
-          "available": true,
-          "price_min": 0,
-          "price_max": 0,
-          "buy_url": "https://tickets-external.mos.ru/widget/wv2/ticket-selection?eventId=71516&performanceId=63314559&agentId=museum255_notmos"
-        }
-      ]
+      "error": "Ошибка обработки — посмотрите вручную",
+      "dates": []
     },
     {
       "id": "okolo-zhivago",
-      "name": "Доктор Живаго//по мотивам романа Б.Пастернака",
+      "name": "Доктор Живаго",
       "theater": "Театр около дома Станиславского",
-      "description": "Спектакль «Доктор Живаго» по роману Бориса Пастернака о любви, о возможности и необходимости принятия противоречий эпохи, где сюжет – цепочка случайностей, которые чудесным образом осуществляют упрямый замысел Провидения. Режиссёр взяла главный русский роман ХХ века и перенесла его на сцену, сохранив пастернаковскую картину поэтического мира.",
-      "image": "https://www.okolo.ru/upload/resize_cache/iblock/0cf/1200_900_2/v41aa4wotm7lzm9n7snkz7kw9nz0fflp.jpg",
+      "description": "",
+      "image": "",
       "url": "https://www.okolo.ru/shows/doktor-zhivago/",
-      "available": true,
+      "available": false,
       "price_min": 0,
       "price_max": 0,
       "currency": "₽",
-      "error": null,
-      "dates": [
-        {
-          "date": "2027-01-22",
-          "time": "19:00",
-          "weekday": "Пт",
-          "available": true,
-          "price_min": 0,
-          "price_max": 0,
-          "buy_url": "https://tickets-external.mos.ru/widget/wv2/ticket-selection?eventId=90294&performanceId=63203789&agentId=museum255_notmos"
-        }
-      ]
+      "error": "Ошибка обработки — посмотрите вручную",
+      "dates": []
     },
     {
       "id": "okolo-lyubimymi",
-      "name": "С любимыми не расставайтесь//А.Володин и Ф.М.Достоевский",
+      "name": "С любимыми не расставайтесь",
       "theater": "Театр около дома Станиславского",
-      "description": "Смокинг и кирзовые сапоги, жабо и телогрейка, кринолин и шапка-ушанка в спектаклях Погребничко мирно соседствуют друг с другом, Так же, как Володин и Достоевский. Режиссером движет не желание противопоставить эпохи или социальные срезы, а скорее уравнять их в правах. Парадоксальное соседство не снижает хрестоматийные образы, а скорее возвышает зэков и бомжей. Спектакль как попытка обнаружить общее в людях независимо от того, где и когда им выпало жить. Жанр спектакля — концерт самодеятельности со сквозным сюжетом из легендарной пьесы Володина. Погребничко «взрывает» бытовую ситуацию каждого из",
-      "image": "https://www.okolo.ru/upload/iblock/d35/jtob3m0h3atxupu9wtm3rrnec2jxudre.jpg",
+      "description": "",
+      "image": "",
       "url": "https://www.okolo.ru/shows/s-lyubimymi-ne-rasstavaytes-a-volodin-i-f-m-dostoevskiy/",
       "available": false,
       "price_min": 0,
       "price_max": 0,
       "currency": "₽",
-      "error": null,
+      "error": "Ошибка обработки — посмотрите вручную",
       "dates": []
     },
     {
@@ -467,6 +419,15 @@
           "price_min": 0,
           "price_max": 0,
           "buy_url": "https://www.afisha.ru/wl/1450/api#/place/1480961"
+        },
+        {
+          "date": "2027-02-25",
+          "time": "19:30",
+          "weekday": "Чт",
+          "available": true,
+          "price_min": 0,
+          "price_max": 0,
+          "buy_url": "https://www.afisha.ru/wl/1450/api#/place/1513490"
         }
       ]
     },
@@ -491,6 +452,15 @@
           "price_min": 0,
           "price_max": 0,
           "buy_url": "https://www.afisha.ru/wl/1450/api#/place/1480738"
+        },
+        {
+          "date": "2027-02-09",
+          "time": "19:00",
+          "weekday": "Вт",
+          "available": true,
+          "price_min": 0,
+          "price_max": 0,
+          "buy_url": "https://www.afisha.ru/wl/1450/api#/place/1513468"
         }
       ]
     },
@@ -688,10 +658,10 @@
           "date": "2026-12-26",
           "time": "19:30",
           "weekday": "Сб",
-          "available": false,
+          "available": true,
           "price_min": 1800,
           "price_max": 5300,
-          "buy_url": "#"
+          "buy_url": "https://vakhtangov.ru/tickets/buy/?stageuid=new&datetime=2026-12-26-19-30-00"
         },
         {
           "date": "2027-01-04",
