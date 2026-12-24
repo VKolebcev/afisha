@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T04:00:30+03:00",
+  "last_updated": "2026-12-24T12:39:20+03:00",
   "productions": [
     {
       "id": "fomenki-arkadiya",
@@ -228,17 +228,36 @@
     },
     {
       "id": "okolo-shkola",
-      "name": "Школа для дураков",
+      "name": "Школа для дураков//С.Соколов",
       "theater": "Театр около дома Станиславского",
-      "description": "",
-      "image": "",
+      "description": "Сюрреалистическая, в высоком смысле наивная и потому бесконечно трогательная история. Главный герой «Школы для дураков», от лица которого ведётся повествование — ученик Такой-то, мальчик с нелинейным восприятием времени и раздвоением личности. Он вспоминает детство, когда учился в школе, и вспоминая, описывает и комментирует мир, в котором прошедшее время то и дело путается с настоящим. Первый роман Саши Соколова (1973), называют одним из важнейших событий в русской литературе ХХ века. Его высоко оценил, к примеру, Владимир Набоков, а выдающиеся теоретики обнаруживают в нетривиальном по структ",
+      "image": "https://www.okolo.ru/upload/resize_cache/iblock/d8e/1200_900_2/dfnd0fmi82l7uekrlv8a5nv140uf1etv.jpg",
       "url": "https://www.okolo.ru/shows/shkola-dlya-durakov-s-sokolov/",
-      "available": false,
+      "available": true,
       "price_min": 0,
       "price_max": 0,
       "currency": "₽",
-      "error": "Ошибка обработки — посмотрите вручную",
-      "dates": []
+      "error": null,
+      "dates": [
+        {
+          "date": "2026-12-24",
+          "time": "19:00",
+          "weekday": "Чт",
+          "available": true,
+          "price_min": 0,
+          "price_max": 0,
+          "buy_url": "https://tickets-external.mos.ru/widget/wv2/ticket-selection?eventId=71502&performanceId=61608888&agentId=museum255_notmos"
+        },
+        {
+          "date": "2027-01-27",
+          "time": "19:00",
+          "weekday": "Ср",
+          "available": true,
+          "price_min": 0,
+          "price_max": 0,
+          "buy_url": "https://tickets-external.mos.ru/widget/wv2/ticket-selection?eventId=71502&performanceId=63203794&agentId=museum255_notmos"
+        }
+      ]
     },
     {
       "id": "okolo-yesterday",
@@ -266,17 +285,27 @@
     },
     {
       "id": "okolo-zhivago",
-      "name": "Доктор Живаго",
+      "name": "Доктор Живаго//по мотивам романа Б.Пастернака",
       "theater": "Театр около дома Станиславского",
-      "description": "",
-      "image": "",
+      "description": "Спектакль «Доктор Живаго» по роману Бориса Пастернака о любви, о возможности и необходимости принятия противоречий эпохи, где сюжет – цепочка случайностей, которые чудесным образом осуществляют упрямый замысел Провидения. Режиссёр взяла главный русский роман ХХ века и перенесла его на сцену, сохранив пастернаковскую картину поэтического мира.",
+      "image": "https://www.okolo.ru/upload/resize_cache/iblock/0cf/1200_900_2/v41aa4wotm7lzm9n7snkz7kw9nz0fflp.jpg",
       "url": "https://www.okolo.ru/shows/doktor-zhivago/",
-      "available": false,
+      "available": true,
       "price_min": 0,
       "price_max": 0,
       "currency": "₽",
-      "error": "Ошибка обработки — посмотрите вручную",
-      "dates": []
+      "error": null,
+      "dates": [
+        {
+          "date": "2027-01-22",
+          "time": "19:00",
+          "weekday": "Пт",
+          "available": true,
+          "price_min": 0,
+          "price_max": 0,
+          "buy_url": "https://tickets-external.mos.ru/widget/wv2/ticket-selection?eventId=90294&performanceId=63203789&agentId=museum255_notmos"
+        }
+      ]
     },
     {
       "id": "okolo-lyubimymi",
@@ -574,6 +603,15 @@
           "price_min": 3300,
           "price_max": 4800,
           "buy_url": "#"
+        },
+        {
+          "date": "2027-03-09",
+          "time": "19:30",
+          "weekday": "Вт",
+          "available": false,
+          "price_min": 3300,
+          "price_max": 4800,
+          "buy_url": "#"
         }
       ]
     },
@@ -621,15 +659,24 @@
           "date": "2027-02-06",
           "time": "19:00",
           "weekday": "Сб",
+          "available": true,
+          "price_min": 1500,
+          "price_max": 15000,
+          "buy_url": "https://vakhtangov.ru/tickets/buy/?stageuid=main&datetime=2027-02-06-19-00-00"
+        },
+        {
+          "date": "2027-02-19",
+          "time": "19:00",
+          "weekday": "Пт",
           "available": false,
           "price_min": 1500,
           "price_max": 15000,
           "buy_url": "#"
         },
         {
-          "date": "2027-02-19",
+          "date": "2027-03-04",
           "time": "19:00",
-          "weekday": "Пт",
+          "weekday": "Чт",
           "available": false,
           "price_min": 1500,
           "price_max": 15000,
@@ -708,6 +755,15 @@
           "price_min": 1800,
           "price_max": 5300,
           "buy_url": "https://vakhtangov.ru/tickets/buy/?stageuid=new&datetime=2027-02-10-19-30-00"
+        },
+        {
+          "date": "2027-03-13",
+          "time": "19:30",
+          "weekday": "Сб",
+          "available": false,
+          "price_min": 1800,
+          "price_max": 5300,
+          "buy_url": "#"
         }
       ]
     },
@@ -728,6 +784,15 @@
           "date": "2027-02-05",
           "time": "19:00",
           "weekday": "Пт",
+          "available": false,
+          "price_min": 350,
+          "price_max": 4200,
+          "buy_url": "#"
+        },
+        {
+          "date": "2027-03-06",
+          "time": "19:00",
+          "weekday": "Сб",
           "available": false,
           "price_min": 350,
           "price_max": 4200,
@@ -774,6 +839,24 @@
           "price_min": 1800,
           "price_max": 5300,
           "buy_url": "https://vakhtangov.ru/tickets/buy/?stageuid=new&datetime=2027-02-17-19-30-00"
+        },
+        {
+          "date": "2027-03-05",
+          "time": "19:30",
+          "weekday": "Пт",
+          "available": false,
+          "price_min": 1800,
+          "price_max": 5300,
+          "buy_url": "#"
+        },
+        {
+          "date": "2027-03-21",
+          "time": "19:30",
+          "weekday": "Вс",
+          "available": false,
+          "price_min": 1800,
+          "price_max": 5300,
+          "buy_url": "#"
         }
       ]
     },
