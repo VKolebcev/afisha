@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T03:58:15+03:00",
+  "last_updated": "2026-12-25T12:41:34+03:00",
   "productions": [
     {
       "id": "fomenki-arkadiya",
@@ -632,19 +632,19 @@
           "date": "2027-01-03",
           "time": "19:00",
           "weekday": "Вс",
-          "available": true,
+          "available": false,
           "price_min": 1500,
           "price_max": 15000,
-          "buy_url": "https://vakhtangov.ru/tickets/buy/?stageuid=main&datetime=2027-01-03-19-00-00"
+          "buy_url": "#"
         },
         {
           "date": "2027-01-25",
           "time": "19:00",
           "weekday": "Пн",
-          "available": false,
+          "available": true,
           "price_min": 1500,
           "price_max": 15000,
-          "buy_url": "#"
+          "buy_url": "https://vakhtangov.ru/tickets/buy/?stageuid=main&datetime=2027-01-25-19-00-00"
         },
         {
           "date": "2027-02-06",
@@ -668,10 +668,10 @@
           "date": "2027-03-04",
           "time": "19:00",
           "weekday": "Чт",
-          "available": false,
+          "available": true,
           "price_min": 1500,
           "price_max": 15000,
-          "buy_url": "#"
+          "buy_url": "https://vakhtangov.ru/tickets/buy/?stageuid=main&datetime=2027-03-04-19-00-00"
         }
       ]
     },
@@ -765,7 +765,7 @@
       "description": "1830-й год. В Болдино, в уединении Александр Сергеевич Пушкин пишет своё первое завершённое прозаическое произведение, знаменитые «Повести Белкина». Всю жизнь обращавший внимание на знаки судьбы, поэт как будто подводит своеобразные итоги прошлого и думает о будущем. Герои его историй любят, страдают, играют роли, блуждают в метели, стреляются на дуэлях, гонятся за похищенной дочерью, ищут счастье, но в конце концов всё в их жизнях меняет Случай. Анатолий Шульев: «Даже когда наступает самое тёмное время года, тёмное время жизни, надо чуть-чуть подождать утра, весны — и за смертью снова жизнь н",
       "image": "https://vakhtangov.ru/uploads/2023/12/DSC03108-250x167.jpg",
       "url": "https://vakhtangov.ru/show/pushkin_tales",
-      "available": false,
+      "available": true,
       "price_min": 350,
       "price_max": 4200,
       "currency": "₽",
@@ -784,10 +784,10 @@
           "date": "2027-03-06",
           "time": "19:00",
           "weekday": "Сб",
-          "available": false,
+          "available": true,
           "price_min": 350,
           "price_max": 4200,
-          "buy_url": "#"
+          "buy_url": "https://vakhtangov.ru/tickets/buy/?stageuid=main&datetime=2027-03-06-19-00-00"
         }
       ]
     },
