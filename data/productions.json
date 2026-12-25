@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25T12:41:34+03:00",
+  "last_updated": "2026-12-25T21:05:04+03:00",
   "productions": [
     {
       "id": "fomenki-arkadiya",
@@ -641,10 +641,10 @@
           "date": "2027-01-25",
           "time": "19:00",
           "weekday": "Пн",
-          "available": true,
+          "available": false,
           "price_min": 1500,
           "price_max": 15000,
-          "buy_url": "https://vakhtangov.ru/tickets/buy/?stageuid=main&datetime=2027-01-25-19-00-00"
+          "buy_url": "#"
         },
         {
           "date": "2027-02-06",
@@ -751,10 +751,10 @@
           "date": "2027-03-13",
           "time": "19:30",
           "weekday": "Сб",
-          "available": false,
+          "available": true,
           "price_min": 1800,
           "price_max": 5300,
-          "buy_url": "#"
+          "buy_url": "https://vakhtangov.ru/tickets/buy/?stageuid=new&datetime=2027-03-13-19-30-00"
         }
       ]
     },
@@ -835,19 +835,19 @@
           "date": "2027-03-05",
           "time": "19:30",
           "weekday": "Пт",
-          "available": false,
+          "available": true,
           "price_min": 1800,
           "price_max": 5300,
-          "buy_url": "#"
+          "buy_url": "https://vakhtangov.ru/tickets/buy/?stageuid=new&datetime=2027-03-05-19-30-00"
         },
         {
           "date": "2027-03-21",
           "time": "19:30",
           "weekday": "Вс",
-          "available": false,
+          "available": true,
           "price_min": 1800,
           "price_max": 5300,
-          "buy_url": "#"
+          "buy_url": "https://vakhtangov.ru/tickets/buy/?stageuid=new&datetime=2027-03-21-19-30-00"
         }
       ]
     },
