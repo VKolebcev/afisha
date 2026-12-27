@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T15:22:24+03:00",
+  "last_updated": "2026-12-27T22:18:24+03:00",
   "productions": [
     {
       "id": "fomenki-arkadiya",
@@ -122,15 +122,6 @@
       "currency": "₽",
       "error": null,
       "dates": [
-        {
-          "date": "2026-12-27",
-          "time": "12:00",
-          "weekday": "Вс",
-          "available": true,
-          "price_min": 0,
-          "price_max": 0,
-          "buy_url": "https://www.mayakovsky.ru/mos-tickets/?event_id=15883"
-        },
         {
           "date": "2027-01-23",
           "time": "18:00",
@@ -949,15 +940,6 @@
       "currency": "₽",
       "error": null,
       "dates": [
-        {
-          "date": "2026-12-27",
-          "time": "19:00",
-          "weekday": "Вс",
-          "available": true,
-          "price_min": 500,
-          "price_max": 30000,
-          "buy_url": "https://www.ermolova.ru/repertoire/view/230/"
-        },
         {
           "date": "2027-01-30",
           "time": "19:00",
