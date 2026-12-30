@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T16:25:00+03:00",
+  "last_updated": "2026-12-30T23:58:50+03:00",
   "productions": [
     {
       "id": "fomenki-arkadiya",
@@ -588,15 +588,6 @@
       "error": null,
       "dates": [
         {
-          "date": "2026-12-30",
-          "time": "14:00",
-          "weekday": "Ср",
-          "available": false,
-          "price_min": 3300,
-          "price_max": 4800,
-          "buy_url": "#"
-        },
-        {
           "date": "2027-01-03",
           "time": "12:00",
           "weekday": "Вс",
@@ -656,15 +647,6 @@
       "currency": "₽",
       "error": null,
       "dates": [
-        {
-          "date": "2026-12-30",
-          "time": "19:00",
-          "weekday": "Ср",
-          "available": false,
-          "price_min": 1500,
-          "price_max": 15000,
-          "buy_url": "#"
-        },
         {
           "date": "2027-01-03",
           "time": "19:00",
@@ -811,7 +793,7 @@
       "description": "1830-й год. В Болдино, в уединении Александр Сергеевич Пушкин пишет своё первое завершённое прозаическое произведение, знаменитые «Повести Белкина». Всю жизнь обращавший внимание на знаки судьбы, поэт как будто подводит своеобразные итоги прошлого и думает о будущем. Герои его историй любят, страдают, играют роли, блуждают в метели, стреляются на дуэлях, гонятся за похищенной дочерью, ищут счастье, но в конце концов всё в их жизнях меняет Случай. Анатолий Шульев: «Даже когда наступает самое тёмное время года, тёмное время жизни, надо чуть-чуть подождать утра, весны — и за смертью снова жизнь н",
       "image": "https://vakhtangov.ru/uploads/2023/12/DSC03108-250x167.jpg",
       "url": "https://vakhtangov.ru/show/pushkin_tales",
-      "available": true,
+      "available": false,
       "price_min": 350,
       "price_max": 4200,
       "currency": "₽",
@@ -830,10 +812,10 @@
           "date": "2027-03-06",
           "time": "19:00",
           "weekday": "Сб",
-          "available": true,
+          "available": false,
           "price_min": 350,
           "price_max": 4200,
-          "buy_url": "https://vakhtangov.ru/tickets/buy/?stageuid=main&datetime=2027-03-06-19-00-00"
+          "buy_url": "#"
         }
       ]
     },
@@ -1179,7 +1161,7 @@
       "name": "Красная Шапочка",
       "theater": "Пространство внутри",
       "description": "",
-      "image": "",
+      "image": "https://static.tildacdn.com/tild6163-3634-4633-b139-333833373866/21.png",
       "url": "https://vnutri.space/redhood",
       "available": false,
       "price_min": 0,
