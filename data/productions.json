@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02T12:45:39+03:00",
+  "last_updated": "2027-01-02T20:41:42+03:00",
   "productions": [
     {
       "id": "fomenki-arkadiya",
@@ -651,10 +651,10 @@
           "date": "2027-01-03",
           "time": "19:00",
           "weekday": "Вс",
-          "available": false,
+          "available": true,
           "price_min": 1500,
           "price_max": 15000,
-          "buy_url": "#"
+          "buy_url": "https://vakhtangov.ru/tickets/buy/?stageuid=main&datetime=2027-01-03-19-00-00"
         },
         {
           "date": "2027-01-25",
